@@ -116,7 +116,7 @@ If S is finite, N is trivial, d = 0 and the statement is trivial.
 
 - SauersML/group-approximation (GitHub, December 2026) proves γ_S(n) ≥ c n^d, which answers Problem 4 of Grigorchuk, arXiv:2611.16279, and states that the existence of the limit is not answered there. The dyadic form of Step 2 of Lemma 2 is the same device as in that note.
 - Symmetric generating sets: Pansu 1983; Breuillard, arXiv:0704.0095; Breuillard and Le Donne, arXiv:1204.1613.
-- Breuillard's Remark 4.2 says that symmetry of the metric is assumed only for simplicity in most of that paper. His metrics are finite on the whole group, while here S can be much smaller than G; that remark does not state the present result, but the general strategy (graded limit, limit shape, volume) is the classical one. The new points needed here are Lemma 2 and the density argument of Claim 2.
+- Breuillard's Remark 4.2 says that symmetry of the metric is assumed only for simplicity in most of that paper. His metrics are finite on the whole group, while here S can be much smaller than G; that remark does not state the present result, but the general strategy (graded limit, limit shape, volume) is the classical one. The further points needed here are Lemma 2 and the density argument of Claim 2.
 - T. Tao, arXiv:1507.01276, p. 7, says in passing, with reference to the last paper only, that |A^n| is always asymptotic to a polynomial for nilpotent groups. The reference treats symmetric sets.
-- Written with the help of an AI. No human has checked the proof. Novelty is presumed, not established.
+- Written with the help of an AI. No human has checked the proof. Novelty is not established.
 - Searches on 31 December 2026 (arXiv, Zenodo, GitHub code, papers listed by OpenAlex as citing arXiv:1111.0512, by title and abstract) found no earlier answer. MathSciNet and zbMATH were not checked.
